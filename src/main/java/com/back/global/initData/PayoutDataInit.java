@@ -69,7 +69,7 @@ public class PayoutDataInit {
     public void collectPayoutItemsMore() {
         payoutFacade.collectPayoutItemsMore(4);
     }
-    
+
     public void runCollectPayoutItemsBatchJob(){
         JobParameters jobParameters = new JobParametersBuilder()
                 .addString(
